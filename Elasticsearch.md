@@ -2,17 +2,23 @@ Do działania wyszukiwarki niezbędne jest uruchomienie instancji [Elasticsearch
 
 ## Instalacja
 
-    $ ./bin/plugin -install elasticsearch/elasticsearch-analysis-stempel/2.4.1
+Zainstaluj zależności:
+
+    # ./bin/plugin -install com.github.chytreg/elasticsearch-analysis-morfologik/2.3.1
+
+Uruchom ponownie serwis:
+
+    # service elasticsearch restart
+
+... lub uruchom proces (jeżeli ElasticSearch nie jest zainstalowany jako pakiet systemowy):
+
+    $ ./bin/elasticsearch start
 
 ## Konfiguracja
 
-Upewnij się, że w pliku elasticsearch.yml jest odblokowane [CORS](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
+Upewnij się, że w pliku elasticsearch.yml jest odblokowane [CORS](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing). W przypadku zmian konieczne jest ponowne uruchomienie serwisu.
 
     http.cors.enabled: true
-
-## Uruchomienie
-
-    $ ./bin/elasticsearch start
 
 ## Indeks
 

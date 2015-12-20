@@ -4,7 +4,7 @@ Do działania wyszukiwarki niezbędne jest uruchomienie instancji [Elasticsearch
 
 Zainstaluj zależności:
 
-    # ./bin/plugin -install com.github.chytreg/elasticsearch-analysis-morfologik/2.3.1
+    # ./bin/plugin install analysis-stempel 
 
 Uruchom ponownie serwis:
 
